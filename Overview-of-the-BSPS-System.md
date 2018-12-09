@@ -4,16 +4,16 @@ At Bourchier Street Primary School, we use a variety of technologies to achieve 
 * Spiceworks
 * Documentation (this GitHub wiki)
 
-* Device Management:
+**Device Management:**
 * Apple School Manager
 * Apple Configurator 2
 * ITAM
 
-* Devices:
+**Devices:**
 * Printers
 * iPads and Tablets
 * Windows PCs
 
-* Servers and Infrastructure:
+**Servers and Infrastructure:**
 * Windows Servers
 * Mac Server
