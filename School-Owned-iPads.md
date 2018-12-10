@@ -4,3 +4,5 @@ There are a few ways we manage School Owned iPads. We use the following:
 * ITAM Stickers: for tracking and stocktakes
 * Meraki Systems Manager: for managing and tracking devices
 
+Also see our naming conventions, which help identify location and type of device
+
